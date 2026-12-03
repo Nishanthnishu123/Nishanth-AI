@@ -1,0 +1,16 @@
+export const colors = {
+  background: "#142923",
+  forest: "#203B32",
+  sage: "#52786B",
+  secondary: "#789B8C",
+  mint: "#BCE4CF",
+  lightMint: "#D7F0E2",
+  text: "#F5FAF7",
+  secondaryText: "#B8CFC5",
+  darkText: "#10251C",
+  success: "#86EBA0",
+  expense: "#F28B82",
+  glass: "rgba(188,228,207,0.14)",
+  glassStrong: "rgba(215,240,226,0.22)",
+  border: "rgba(215,240,226,0.22)",
+};
